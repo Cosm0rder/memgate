@@ -1,0 +1,9 @@
+state/
+logs/
+ledger.jsonl
+alerts.log
+config.json.prod
+build*.log
+BUILD_PROMPT*.txt
+__pycache__/
+*.pyc

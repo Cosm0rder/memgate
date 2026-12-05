@@ -1,0 +1,7 @@
+{
+  "budget_gib": 50,
+  "ceiling_gib": 60,
+  "runaway_gib": 30,
+  "est_blowout_factor": 2.0,
+  "est_blowout_slack_gib": 4
+}
